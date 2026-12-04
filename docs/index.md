@@ -1,35 +1,31 @@
-# Home
+# Գլխավոր էջ
 
-## Hello, new student!
+## Բարև, նոր ուսանող։
 
 ![](./images/week01/assignment-photo.jpg)
 
-## Welcome to your new Fab Academy site
+## Բարի գալուստ իմ Fab Academy կայք
 
-This is an example student blog for the Fab Academy.
+Սա Fab Academy-ի ուսանողական փաստաթղթավորման կայքի օրինակ է։
 
-## How to edit it
+## Ինչպես խմբագրել կայքը
 
-You can edit it on [Gitlab](http://gitlab.fabcloud.org). The software used turns simple text files
-written in [Markdown](https://en.wikipedia.org/wiki/Markdown) format, into the site you are navigating.
+Կայքը կարելի է խմբագրել [GitLab](http://gitlab.fabcloud.org) հարթակում։ Օգտագործվող ծրագրային ապահովումը [Markdown](https://en.wikipedia.org/wiki/Markdown) ձևաչափով գրված պարզ տեքստային ֆայլերը վերածում է կայքի էջերի։
 
-No worries, you can't break anything, all the changes you make are saved under [Version Control](https://en.wikipedia.org/wiki/Version_control) using [GIT](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control). This means that you have all the different versions of your page saved and available all the time in the Gitlab interface.
+Փոփոխությունների համար անհանգստանալու կարիք չկա, քանի որ դրանք պահպանվում են տարբերակների կառավարման՝ [Version Control](https://en.wikipedia.org/wiki/Version_control) համակարգի միջոցով՝ օգտագործելով [Git](https://git-scm.com/book/en/v2/Getting-Started-About-Version-Control)։ Սա նշանակում է, որ էջերի բոլոր տարբերակները պահպանվում են և անհրաժեշտության դեպքում հասանելի են GitLab-ում։
 
-## In short
+## Համառոտ տեղեկություններ
 
-- This website is built automatically by gitlab every time you edit the files in the docs folder
-- It does so thanks to [Mkdocs](https://mkdocs.org) a static site generator written in Python
-- You must start customizing the file `mkdocs.yml` with your information
-- You can change the looks of your website using mkdocs themes, you can find in the `mkdocs.yml` the options for the [Material Mkdocs theme](https://squidfunk.github.io/mkdocs-material/)
-- If you want to start from scratch, you can delete everything (using [git-rm](https://git-scm.com/docs/git-rm)) in this repository and push any other static website
+- Այս կայքը ավտոմատ կերպով ստեղծվում է GitLab-ի միջոցով՝ ամեն անգամ, երբ խմբագրվում են `docs` թղթապանակի ֆայլերը։
+- Դրա համար օգտագործվում է [MkDocs](https://mkdocs.org) համակարգը, որը Python-ով գրված ստատիկ կայքերի գեներատոր է։
+- Կայքը անհատականացնելու համար անհրաժեշտ է խմբագրել `mkdocs.yml` ֆայլը։
+- Կայքի արտաքին տեսքը կարելի է փոխել MkDocs-ի թեմաների միջոցով։ [Material for MkDocs](https://squidfunk.github.io/mkdocs-material/) թեմայի կարգավորումները գտնվում են `mkdocs.yml` ֆայլում։
+- Եթե ցանկանում եք ամեն ինչ սկսել սկզբից, կարող եք հեռացնել պահոցի ֆայլերը՝ օգտագործելով [git-rm](https://git-scm.com/docs/git-rm), և հրապարակել մեկ այլ ստատիկ կայք։
 
-# About Me
+# Իմ մասին
 
-Hi! My name is Andreas, and I am 16 years old.
+Բարև։ Իմ անունը Անդրեաս է, և ես 16 տարեկան եմ։
 
-I am a student who enjoys watching films and following football. I also really enjoy mathematics and statistics because I like working with numbers, finding patterns, and solving problems.
+Ես աշակերտ եմ, սիրում եմ դիտել ֆիլմեր և հետևել ֆուտբոլային իրադարձություններին։ Շատ եմ սիրում նաև մաթեմատիկան և վիճակագրությունը, քանի որ ինձ հետաքրքրում է թվերի հետ աշխատելը, օրինաչափություններ գտնելը և խնդիրներ լուծելը։
 
-I am currently learning how to create websites using VS Code, Git Bash, and GitHub. At first, connecting GitHub with Git Bash and VS Code was difficult for me. I had problems understanding how Git repositories work and how to upload my project to GitHub.
-
-These difficulties are part of my learning process. I am trying to understand Git and GitHub better and become more confident using these tools.
-
+Ներկայումս սովորում եմ կայքեր ստեղծել՝ օգտագործելով VS Code, Git Bash և GitHub։ Սկզբում ինձ համար դժվար էր GitHub-ը կապել Git Bash-ի և VS Code-ի հետ։ Դժվարանում էի հասկանալ, թե ինչպես են աշխատում Git-ի պահոցները և ինչպես պետք է նախագիծը վերբեռնել GitHub։

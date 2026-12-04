@@ -1,19 +1,20 @@
-# 1. Principles and practices
+# 1. Սկզբունքներ և գործնական աշխատանք
 
-## Git tutorial
-# Week 1 – Creating My Fab Lab Website
+## Git-ի ուսուցում
 
-## Introduction
+# Շաբաթ 1 – Իմ Fab Lab կայքի ստեղծումը
 
-During Week 1, I started creating my Fab Lab documentation website. This website will be used to document my learning process, projects, problems, and solutions during my studies at Fab Lab.
+## Ներածություն
 
-This was my first time working with several tools together, including VS Code, Git Bash, GitHub, Git, Markdown, and MkDocs. At first, the process was difficult, but solving the problems helped me understand how these tools work.
+Առաջին շաբաթվա ընթացքում ես սկսեցի ստեղծել իմ Fab Lab-ի աշխատանքների փաստագրման կայքը։ Այս կայքում ներկայացնելու եմ իմ ուսումնական գործընթացը, նախագծերը, առաջացած խնդիրները և դրանց լուծումները Fab Lab-ում սովորելու ընթացքում։
 
-## Starting With the Template
+Սա առաջին անգամն էր, երբ ես միաժամանակ աշխատում էի մի քանի գործիքներով՝ VS Code, Git Bash, GitHub, Git, Markdown և MkDocs։ Սկզբում գործընթացը դժվար էր, սակայն խնդիրները լուծելու ընթացքում ավելի լավ հասկացա, թե ինչպես են աշխատում այս գործիքները։
 
-My teacher gave me a Fab Academy website template. I downloaded the template to my computer and opened the project folder in VS Code.
+## Աշխատանքի սկիզբը՝ պատրաստի ձևանմուշով
 
-The project contained files and folders such as:
+Իմ ուսուցիչն ինձ տրամադրեց Fab Academy-ի կայքի պատրաստի ձևանմուշ։ Ես ներբեռնեցի այն համակարգչիս մեջ և նախագծի թղթապանակը բացեցի VS Code ծրագրով։
+
+Նախագիծը պարունակում էր հետևյալ ֆայլերն ու թղթապանակները՝
 
     docs/
     mkdocs.yml
@@ -22,126 +23,126 @@ The project contained files and folders such as:
     README.md
     requirements.txt
 
-I learned that the `docs` folder contains most of the content that appears on my website.
+Ես սովորեցի, որ `docs` թղթապանակում գտնվում է իմ կայքում ցուցադրվող բովանդակության մեծ մասը։
 
-I also learned that `mkdocs.yml` is an important configuration file that controls the website name, navigation, theme, and other settings.
+Նաև հասկացա, որ `mkdocs.yml`-ը կարևոր կարգավորումների ֆայլ է, որը կառավարում է կայքի անվանումը, էջերի ցանկը, ձևավորումը և այլ կարգավորումներ։
 
-## Using VS Code
+## VS Code-ի օգտագործումը
 
-I used VS Code to open and edit the files of my website.
+Ես օգտագործեցի VS Code ծրագիրը՝ իմ կայքի ֆայլերը բացելու և խմբագրելու համար։
 
-At first, it was difficult to understand which files I needed to edit because the template contained many different files.
+Սկզբում դժվարանում էի հասկանալ, թե որ ֆայլերը պետք է փոփոխեմ, քանի որ ձևանմուշում կային բազմաթիվ տարբեր ֆայլեր։
 
-Later, I understood that most of my documentation should be written in Markdown files inside the `docs` folder.
+Հետագայում հասկացա, որ իմ աշխատանքների փաստագրության մեծ մասը պետք է գրեմ `docs` թղթապանակում գտնվող Markdown ֆայլերում։
 
-For example:
+Օրինակ՝
 
     docs/index.md
 
-is used for the Home page, while:
+ֆայլը նախատեսված է գլխավոր էջի համար, իսկ
 
     docs/about/index.md
 
-contains my About Me page.
+ֆայլը պարունակում է «Իմ մասին» էջի բովանդակությունը։
 
-## Learning Git Bash
+## Git Bash-ի ուսումնասիրությունը
 
-I used Git Bash to communicate with Git and GitHub.
+Ես օգտագործեցի Git Bash-ը՝ Git-ի և GitHub-ի հետ աշխատելու համար։
 
-At first, I sometimes had problems because I was not sure which folder Git Bash was currently using.
+Սկզբում երբեմն խնդիրներ էի ունենում, քանի որ վստահ չէի, թե Git Bash-ը տվյալ պահին որ թղթապանակում է գտնվում։
 
-I learned several useful commands:
+Ես սովորեցի մի քանի օգտակար հրամաններ։
 
     pwd
 
-This shows my current location.
+Այս հրամանը ցույց է տալիս իմ ընթացիկ գտնվելու վայրը։
 
     ls
 
-This shows the files and folders in my current location.
+Այս հրամանը ցույց է տալիս ընթացիկ թղթապանակի ֆայլերն ու ենթաթղթապանակները։
 
     cd folder-name
 
-This allows me to enter another folder.
+Այս հրամանի միջոցով կարող եմ անցնել մեկ այլ թղթապանակ։
 
-For example, to enter my website project I used:
+Օրինակ՝ իմ կայքի նախագծի թղթապանակը բացելու համար օգտագործեցի՝
 
     cd ~/Downloads/my-website
 
-## Creating My GitHub Repository
+## Իմ GitHub պահոցի ստեղծումը
 
-I created a GitHub repository called:
+Ես GitHub-ում ստեղծեցի պահոց՝ հետևյալ անվանումով՝
 
     my-website
 
-I connected my local website project to this repository so that I could save my work online and keep a history of my changes.
+Ես իմ համակարգչում գտնվող կայքի նախագիծը կապեցի այս պահոցի հետ, որպեսզի կարողանամ աշխատանքս պահպանել համացանցում և հետևել կատարված փոփոխությունների պատմությանը։
 
-I learned that GitHub is useful because I can store my project online and access it from another computer.
+Ես հասկացա, որ GitHub-ը օգտակար է, քանի որ կարող եմ նախագիծս պահպանել առցանց և հասանելի դարձնել այն մեկ այլ համակարգչից։
 
-## Problem: Repository Already Existed
+## Խնդիր․ պահոցն արդեն գոյություն ուներ
 
-When I tried to clone my repository on another computer, I received this error:
+Երբ փորձեցի մեկ այլ համակարգչում պատճենել իմ պահոցը, ստացա հետևյալ սխալը՝
 
     fatal: destination path 'my-website' already exists and is not an empty directory.
 
-This happened because a folder called `my-website` already existed on that computer.
+Այս սխալն առաջացավ, քանի որ այդ համակարգչում արդեն գոյություն ուներ `my-website` անունով թղթապանակ։
 
-Instead of cloning the repository again, I entered the existing folder and checked whether it was connected to GitHub.
+Պահոցը նորից պատճենելու փոխարեն ես բացեցի արդեն գոյություն ունեցող թղթապանակը և ստուգեցի՝ արդյոք այն կապված է GitHub-ի հետ։
 
-I used:
+Օգտագործեցի հետևյալ հրամանը՝
 
     git remote -v
 
-This command showed me which GitHub repository was connected to my project.
+Այս հրամանը ցույց տվեց, թե GitHub-ի որ պահոցի հետ է կապված իմ նախագիծը։
 
-## Working From Another Computer
+## Աշխատանք մեկ այլ համակարգչից
 
-I also learned how to continue working on my website from another computer.
+Ես նաև սովորեցի, թե ինչպես կարող եմ շարունակել իմ կայքի վրա աշխատանքը մեկ այլ համակարգչից։
 
-Before starting work, I can use:
+Աշխատանքը սկսելուց առաջ կարող եմ օգտագործել՝
 
     git pull origin main
 
-This downloads the newest version of my project from GitHub.
+Այս հրամանը GitHub-ից ներբեռնում և միավորում է իմ նախագծի վերջին փոփոխությունները։
 
-After editing my website, I can upload my new changes using:
+Կայքի ֆայլերը խմբագրելուց հետո կարող եմ նոր փոփոխությունները ուղարկել GitHub՝ օգտագործելով հետևյալ հրամանները՝
 
     git add .
     git commit -m "Update website"
     git push origin main
 
-This means I can work on the same project from different computers without creating a new website every time.
+Սա նշանակում է, որ կարող եմ նույն նախագծի վրա աշխատել տարբեր համակարգիչներից՝ առանց ամեն անգամ նոր կայք ստեղծելու։
 
-## My Git Workflow
+## Git-ով աշխատելու իմ հերթականությունը
 
-During Week 1, I learned this basic workflow:
+Առաջին շաբաթվա ընթացքում ես սովորեցի աշխատանքի հետևյալ հիմնական հերթականությունը՝
 
-    Open project
-        ↓
+    Բացել նախագիծը
+            ↓
     git pull origin main
-        ↓
-    Edit files in VS Code
-        ↓
-    Save with Ctrl + S
-        ↓
+            ↓
+    Խմբագրել ֆայլերը VS Code-ում
+            ↓
+    Պահպանել Ctrl + S-ով
+            ↓
     git add .
-        ↓
+            ↓
     git commit
-        ↓
+            ↓
     git push origin main
 
-## What I Learned
+## Ինչ սովորեցի
 
-During Week 1, I learned how to:
+Առաջին շաբաթվա ընթացքում ես սովորեցի՝
 
-- Open and edit a website project in VS Code
-- Understand the basic structure of the Fab Academy template
-- Use Markdown files
-- Navigate folders using Git Bash
-- Use basic Git commands
-- Connect my project to GitHub
-- Clone and pull a repository
-- Commit and push my changes
-- Continue working on the same project from another computer
+- Բացել և խմբագրել կայքի նախագիծը VS Code-ում։
+- Հասկանալ Fab Academy-ի ձևանմուշի հիմնական կառուցվածքը։
+- Օգտագործել Markdown ֆայլերը։
+- Git Bash-ի միջոցով տեղաշարժվել թղթապանակների միջև։
+- Օգտագործել Git-ի հիմնական հրամանները։
+- Իմ նախագիծը կապել GitHub-ի հետ։
+- Պատճենել պահոցը և ներբեռնել վերջին փոփոխությունները։
+- Պահպանել փոփոխությունները commit-ի միջոցով և ուղարկել GitHub։
+- Շարունակել նույն նախագծի վրա աշխատանքը մեկ այլ համակարգչից։
 
-The biggest challenge was understanding how VS Code, Git, GitHub, and the website template work together. By solving each problem step by step, I started to understand the complete workflow.
+Ամենամեծ դժվարությունը հասկանալն էր, թե ինչպես են VS Code-ը, Git-ը, GitHub-ը և կայքի ձևանմուշը միասին աշխատում։ Յուրաքանչյուր խնդիր քայլ առ քայլ լուծելու արդյունքում ես սկսեցի ավելի լավ հասկանալ աշխատանքի ամբողջ գործընթացը։

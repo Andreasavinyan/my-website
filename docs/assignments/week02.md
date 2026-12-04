@@ -1,216 +1,216 @@
-# Second part of process of making website
-# Week 2 – Customizing and Publishing My Website
+# Կայքի ստեղծման գործընթացի երկրորդ մասը
 
-## Introduction
+# Շաբաթ 2 – Իմ կայքի անհատականացումը և հրապարակումը
 
-During Week 2, I continued developing my Fab Lab documentation website.
+## Ներածություն
 
-My goal was to personalize the website, create my own pages, add information about myself, add images, and finally publish the correct version of the website online.
+Երկրորդ շաբաթվա ընթացքում ես շարունակեցի զարգացնել իմ Fab Lab-ի աշխատանքների փաստագրման կայքը։
 
-During this process, I faced several problems with Markdown, GitHub Pages, MkDocs, branches, and deployment. Solving these problems helped me understand much more about how a website is built and published.
+Իմ նպատակն էր կայքը հարմարեցնել իմ նախասիրություններին, ստեղծել սեփական էջերը, ավելացնել տեղեկություններ իմ մասին, տեղադրել նկարներ և վերջում համացանցում հրապարակել կայքի ճիշտ տարբերակը։
 
-## Creating My About Me Page
+Այս գործընթացի ընթացքում ես հանդիպեցի մի շարք խնդիրների՝ կապված Markdown-ի, GitHub Pages-ի, MkDocs-ի, Git-ի ճյուղերի և կայքի հրապարակման հետ։ Այդ խնդիրների լուծումն օգնեց ինձ ավելի լավ հասկանալ, թե ինչպես է ստեղծվում և հրապարակվում կայքը։
 
-I created and edited my About Me page.
+## «Իմ մասին» էջի ստեղծումը
 
-I added information about myself, my school, Fab Academy, and my interests.
+Ես ստեղծեցի և խմբագրեցի իմ «Իմ մասին» էջը։
 
-I wrote about my interest in football and training. I also wrote that some of my favorite school subjects are statistics, mathematics, and physics.
+Այնտեղ ավելացրի տեղեկություններ իմ, իմ դպրոցի, Fab Academy-ի և իմ հետաքրքրությունների մասին։
 
-In my free time, I enjoy playing video games and watching films.
+Ես գրեցի ֆուտբոլի և սպորտային մարզումների նկատմամբ իմ հետաքրքրության մասին։ Նշեցի նաև, որ դպրոցում իմ սիրելի առարկաներից են վիճակագրությունը, մաթեմատիկան և ֆիզիկան։
 
-My About Me page is stored in:
+Ազատ ժամանակ սիրում եմ խաղալ տեսախաղեր և դիտել ֆիլմեր։
+
+Իմ «Իմ մասին» էջը գտնվում է հետևյալ ֆայլում՝
 
     docs/about/index.md
 
-I learned that Markdown uses `#` symbols to create headings.
+Ես սովորեցի, որ Markdown-ում վերնագրեր ստեղծելու համար օգտագործվում է `#` նշանը։
 
-For example:
+Օրինակ՝
 
-    # About Me
+    # Իմ մասին
 
-    ## My Interests
+    ## Իմ հետաքրքրությունները
 
-## Creating My Welcome Page
+## Գլխավոր էջի ստեղծումը
 
-I also customized the website so that it could introduce my documentation.
+Ես նաև փոփոխեցի կայքի գլխավոր էջը, որպեսզի այն ներկայացնի իմ աշխատանքներն ու փաստագրությունը։
 
-The purpose of my website is to document my learning process at Fab Lab. I will use it to show what I learn, what I create, the problems I face, and how I solve them.
+Իմ կայքի նպատակն է փաստագրել Fab Lab-ում իմ ուսումնական գործընթացը։ Այստեղ ներկայացնելու եմ, թե ինչ եմ սովորում, ինչ եմ ստեղծում, ինչ խնդիրների եմ հանդիպում և ինչպես եմ դրանք լուծում։
 
-## Adding Images
+## Նկարների ավելացումը
 
-I wanted to add an image to my About Me page.
+Ես ցանկանում էի նկար ավելացնել իմ «Իմ մասին» էջում։
 
-At first, the image did not appear.
+Սկզբում նկարը չէր երևում։
 
-The problem was that I had written the Markdown image syntax incorrectly. I had extra symbols in the code.
+Խնդիրն այն էր, որ ես սխալ էի գրել Markdown-ում նկար ավելացնելու կոդը։ Կոդում կային ավելորդ նշաններ։
 
-I learned that the correct Markdown syntax for an image is:
+Ես սովորեցի, որ Markdown-ում նկար ավելացնելու ճիշտ ձևն է՝
 
-    ![Image description](image-link)
+    ![Նկարի նկարագրություն](նկարի-հղում)
 
-I also learned that images can be stored inside the project.
+Ես նաև սովորեցի, որ նկարները կարելի է պահպանել հենց նախագծի ներսում։
 
-For example:
+Օրինակ՝
 
     docs/images/
 
-Then the Markdown page can reference the image from that folder.
+Այնուհետև Markdown էջում կարելի է օգտագործել այդ թղթապանակում գտնվող նկարի հղումը։
 
-## Saving My Changes
+## Իմ փոփոխությունների պահպանումը
 
-After editing a page in VS Code, I first save it using:
+VS Code-ում որևէ էջ խմբագրելուց հետո նախ պահպանում եմ այն՝ սեղմելով՝
 
     Ctrl + S
 
-Then I use Git Bash.
+Այնուհետև օգտագործում եմ Git Bash-ը։
 
-The commands I normally use are:
+Սովորաբար օգտագործում եմ հետևյալ հրամանները՝
 
     git add .
     git commit -m "Update website"
     git push origin main
 
-`git add .` prepares my changed files.
+`git add .` հրամանը պատրաստում է փոփոխված ֆայլերը պահպանման համար։
 
-`git commit` creates a saved version of those changes.
+`git commit` հրամանը ստեղծում է փոփոխությունների պահպանված տարբերակ։
 
-`git push` sends the commit to GitHub.
+`git push` հրամանը պահպանված փոփոխություններն ուղարկում է GitHub։
 
-## Problem: My Website Showed the Original Template
+## Խնդիր․ իմ կայքում երևում էր սկզբնական ձևանմուշը
 
-One of the biggest problems happened after I published the website.
+Ամենամեծ խնդիրներից մեկը տեղի ունեցավ կայքը հրապարակելուց հետո։
 
-My GitHub Pages website was online, but instead of showing my personalized Home and About Me pages, it showed the original template.
+Իմ GitHub Pages կայքն արդեն հասանելի էր համացանցում, սակայն իմ փոփոխած գլխավոր և «Իմ մասին» էջերի փոխարեն ցուցադրվում էր սկզբնական ձևանմուշը։
 
-The website displayed:
+Կայքում գրված էր՝
 
     Welcome to your new Fab Academy site
 
-At first, I thought that my work had disappeared.
+Սկզբում մտածեցի, որ իմ կատարած աշխատանքը կորել է։
 
-However, my files were still saved in Git.
+Սակայն իրականում իմ ֆայլերը դեռ պահպանված էին Git-ում։
 
-## Understanding Main and gh-pages
+## main և gh-pages ճյուղերի տարբերությունը
 
-I learned that my project uses MkDocs.
+Ես սովորեցի, որ իմ նախագիծն օգտագործում է MkDocs։
 
-The `main` branch contains my source files, including my Markdown documentation.
+`main` ճյուղում գտնվում են նախագծի սկզբնական ֆայլերը, այդ թվում՝ իմ Markdown փաստագրությունը։
 
-MkDocs builds these files into the final website.
+MkDocs-ն այդ ֆայլերի հիման վրա ստեղծում է կայքի վերջնական տարբերակը։
 
-The built website can then be stored in the `gh-pages` branch.
+Ստեղծված կայքը կարող է պահպանվել `gh-pages` ճյուղում։
 
-I used:
+Ես օգտագործեցի հետևյալ հրամանը՝
 
     mkdocs gh-deploy --force
 
-to build and deploy my MkDocs website.
+Այս հրամանի միջոցով ստեղծեցի և հրապարակեցի իմ MkDocs կայքը։
 
-In GitHub Pages settings, I then used:
+Այնուհետև GitHub Pages-ի կարգավորումներում ընտրեցի՝
 
     Branch: gh-pages
     Folder: / (root)
 
-This allowed GitHub Pages to display the built MkDocs website instead of the source files from the main branch.
+Դրա շնորհիվ GitHub Pages-ը սկսեց ցուցադրել MkDocs-ի միջոցով ստեղծված կայքը՝ `main` ճյուղի սկզբնական ֆայլերի փոխարեն։
 
-## Problem: GitHub Internal Server Error
+## Խնդիր․ GitHub-ի ներքին սերվերի սխալ
 
-While pushing my work, I received an error:
+Իմ աշխատանքը GitHub ուղարկելու ժամանակ ստացա հետևյալ սխալը՝
 
     remote: Internal Server Error
     remote rejected
 
-At first, I thought I had made a mistake.
+Սկզբում մտածեցի, որ ես եմ ինչ-որ սխալ թույլ տվել։
 
-However, the problem came from the remote GitHub server.
+Սակայն խնդիրը կապված էր GitHub-ի հեռակա սերվերի հետ։
 
-I tried the push again later:
+Որոշ ժամանակ անց կրկին փորձեցի ուղարկել փոփոխությունները՝
 
     git push origin main
 
-The second attempt worked successfully.
+Երկրորդ փորձը հաջողվեց։
 
-This taught me that not every error is caused by my code. Sometimes an external service can temporarily have a problem.
+Այս դեպքն ինձ սովորեցրեց, որ ոչ բոլոր սխալներն են առաջանում իմ գրած կոդի պատճառով։ Երբեմն արտաքին ծառայություններում նույնպես կարող են ժամանակավոր խնդիրներ առաջանալ։
 
-## Problem: My Pages Seemed to Disappear
+## Խնդիր․ իմ էջերը կարծես անհետացել էին
 
-At another point, my Home, Welcome, and About Me content seemed to disappear.
+Մեկ այլ փուլում իմ գլխավոր, ողջույնի և «Իմ մասին» էջերի բովանդակությունը կարծես անհետացել էր։
 
-Instead of rewriting everything, I learned how to use Git history.
+Ամեն ինչ նորից գրելու փոխարեն ես սովորեցի օգտագործել Git-ի փոփոխությունների պատմությունը։
 
-I used:
+Օգտագործեցի հետևյալ հրամանը՝
 
     git log --oneline --all -10
 
-This showed previous versions of my project.
+Այս հրամանը ցույց տվեց իմ նախագծի նախորդ տարբերակները։
 
-I could see commits such as:
+Ես կարող էի տեսնել հետևյալ անուններով commit-ներ՝
 
     Update About Me
     Update my About Me
     My website
     Initial commit
 
-I also learned how to inspect files from an older commit using:
+Ես նաև սովորեցի, թե ինչպես կարելի է դիտել հին commit-ում պահպանված ֆայլերը՝ օգտագործելով՝
 
     git show
 
-For example:
+Օրինակ՝
 
     git show COMMIT-ID:docs/about/index.md
 
-This allowed me to see an older version of my About Me page.
+Այս հրամանի միջոցով կարողացա տեսնել իմ «Իմ մասին» էջի ավելի հին տարբերակը։
 
-## Recovering My Work
+## Իմ աշխատանքի վերականգնումը
 
-After finding the correct previous version, I learned that Git can restore a file from an older commit.
+Նախորդ ճիշտ տարբերակը գտնելուց հետո սովորեցի, որ Git-ի միջոցով կարելի է վերականգնել ֆայլը հին commit-ից։
 
-The command has this structure:
+Հրամանի կառուցվածքը հետևյալն է՝
 
     git restore --source=COMMIT-ID -- FILE
 
-I used this method to recover my Home and About Me content.
+Ես օգտագործեցի այս մեթոդը՝ իմ գլխավոր և «Իմ մասին» էջերի բովանդակությունը վերականգնելու համար։
 
-After restoring the files, I saved them again with Git:
+Ֆայլերը վերականգնելուց հետո կրկին պահպանեցի դրանք Git-ի միջոցով՝
 
     git add .
     git commit -m "Restore Home and About Me"
     git push origin main
 
-This was one of the most important things I learned during this project.
+Սա այս նախագծի ընթացքում իմ սովորած ամենակարևոր բաներից մեկն էր։
 
-Git does not only upload files to GitHub. It also keeps a history of the project, which can help recover previous work if something goes wrong.
+Git-ը ոչ միայն ֆայլերն ուղարկում է GitHub, այլև պահպանում է նախագծի փոփոխությունների պատմությունը։ Դրա շնորհիվ հնարավոր է վերականգնել նախկին աշխատանքը, եթե որևէ խնդիր առաջանա։
 
-## Publishing the Final Website
+## Կայքի վերջնական հրապարակումը
 
-After fixing my pages, I built and deployed the website using:
+Էջերի հետ կապված խնդիրները լուծելուց հետո ես ստեղծեցի և հրապարակեցի կայքը՝ օգտագործելով՝
 
     mkdocs gh-deploy --force
 
-Then I configured GitHub Pages to publish from the `gh-pages` branch.
+Այնուհետև GitHub Pages-ը կարգավորեցի այնպես, որ կայքը հրապարակվի `gh-pages` ճյուղից։
 
-After refreshing the website, my personalized website was working correctly.
+Կայքը թարմացնելուց հետո իմ անհատականացված կայքը ճիշտ էր աշխատում։
 
-## Final Result
+## Վերջնական արդյունքը
 
-At the end of Week 2, I had a working Fab Lab documentation website with my own content.
+Երկրորդ շաբաթվա ավարտին ես արդեն ունեի աշխատող Fab Lab-ի փաստագրման կայք՝ իմ սեփական բովանդակությամբ։
 
-I learned how to:
+Ես սովորեցի՝
 
-- Write documentation using Markdown
-- Create and edit website pages
-- Add images
-- Use Git commits
-- Push changes to GitHub
-- Understand Git branches
-- Use MkDocs
-- Deploy a website
-- Configure GitHub Pages
-- Read error messages
-- Find previous commits
-- Recover old versions of files
-- Solve deployment problems
+- Markdown-ի միջոցով գրել փաստագրություն։
+- Ստեղծել և խմբագրել կայքի էջերը։
+- Ավելացնել նկարներ։
+- Օգտագործել Git-ի commit-ները։
+- Փոփոխություններն ուղարկել GitHub։
+- Հասկանալ Git-ի ճյուղերի տարբերությունները։
+- Օգտագործել MkDocs։
+- Հրապարակել կայքը համացանցում։
+- Կարգավորել GitHub Pages-ը։
+- Կարդալ և հասկանալ սխալի հաղորդագրությունները։
+- Գտնել նախկին commit-ները։
+- Վերականգնել ֆայլերի հին տարբերակները։
+- Լուծել կայքի հրապարակման ընթացքում առաջացած խնդիրները։
 
-The problems I faced made the project more difficult, but they also helped me understand Git, GitHub, MkDocs, and website development much better. 
-
+Իմ հանդիպած խնդիրները դժվարացրին նախագծի իրականացումը, սակայն միաժամանակ օգնեցին ինձ շատ ավելի լավ հասկանալ Git-ի, GitHub-ի, MkDocs-ի և կայքերի ստեղծման գործընթացը։
