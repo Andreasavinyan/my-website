@@ -1,5 +1,5 @@
 site_name: Անդրեաս Ավինյան | Fab Lab
-site_description: Անդրեաս Ավինյանի Fab Lab ուսումնական փաստաթղթավորման կայք
+site_description: Անդրեաս Ավինյանի Fab Lab ուսումնական կայք
 site_author: Andreas Avinyan
 copyright: Հեղինակային իրավունք © 2026 Անդրեաս Ավինյան
 
@@ -43,11 +43,11 @@ theme:
   language: en
 
   font:
-    text: Roboto
+    text: Noto Sans Armenian
     code: Roboto Mono
 
   icon:
-    logo: material/memory
+    logo: material/cube-outline
 
   favicon: images/favicon.svg
 
@@ -70,9 +70,7 @@ theme:
     - navigation.tabs
     - navigation.tabs.sticky
     - navigation.sections
-    - navigation.expand
     - navigation.top
-    - navigation.instant
     - search.suggest
     - search.highlight
     - content.code.copy
@@ -85,6 +83,9 @@ extra:
 
 extra_css:
   - stylesheets/extra.css
+
+extra_javascript:
+  - javascripts/animations.js
 
 plugins:
   - search
@@ -103,8 +104,3 @@ markdown_extensions:
       anchor_linenums: true
   - toc:
       permalink: true
-extra_css:
-  - stylesheets/extra.css
-
-extra_javascript:
-  - javascripts/animations.js
