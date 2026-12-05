@@ -398,3 +398,72 @@ body {
         transition: none;
     }
 }
+/* HOMEPAGE IMPROVEMENTS */
+
+.md-grid {
+    max-width: 1440px;
+}
+
+.fab-grid > p {
+    display: contents;
+}
+
+.fab-grid > p > a.fab-card {
+    display: flex;
+    align-items: center;
+    min-height: 110px;
+    font-size: 0.85rem;
+    line-height: 1.7;
+}
+
+.fab-hero {
+    background-size: 200% 200%;
+    animation: fab-glow 12s ease infinite;
+}
+
+@keyframes fab-glow {
+    0%, 100% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+}
+
+.fab-cube-face {
+    background-image:
+        linear-gradient(
+            rgba(96, 165, 250, 0.18) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            rgba(96, 165, 250, 0.18) 1px,
+            transparent 1px
+        );
+
+    background-size: 25px 25px;
+}
+
+.fab-card {
+    position: relative;
+}
+
+.fab-card:hover {
+    background: linear-gradient(
+        145deg,
+        #192b50,
+        #25204a
+    );
+}
+
+.fab-card:focus-visible {
+    outline: 3px solid #38bdf8;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .fab-hero {
+        animation: none;
+    }
+}
